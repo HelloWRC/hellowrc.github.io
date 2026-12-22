@@ -1,1 +1,19 @@
-// place your custom styles here
+@media screen {
+  div[class*="language-"]:has(> .vp-copy-code-button) {
+    // 给复制按钮留出空间，并保持行号与代码对齐。
+    pre code,
+    .line-numbers {
+      padding-top: 2.75rem;
+    }
+
+    &::before {
+      right: 3.25rem;
+    }
+
+    > .vp-copy-code-button {
+      top: 0;
+      right: 0.25rem;
+      opacity: 1;
+    }
+  }
+}
