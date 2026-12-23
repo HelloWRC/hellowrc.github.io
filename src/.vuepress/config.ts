@@ -2,6 +2,9 @@ import { defineUserConfig } from "vuepress";
 
 import theme from "./theme.js";
 
+// 让静态页面中的文章日期与北京时间一致，避免 UTC 构建时跨日。
+process.env.TZ = "Asia/Shanghai";
+
 export default defineUserConfig({
   base: "/",
 
